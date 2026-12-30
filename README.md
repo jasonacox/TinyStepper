@@ -39,6 +39,8 @@ This library is available via the Arduino IDE.  Install this library via `Tools`
 
 You can also install the latest version manually by cloning this repo into your Arduino library folder (e.g. `~/Documents/Arduino/libraries`).  
 
+**Board compatibility:** TinyStepper 1.2.0 compiles with its examples on Uno, Uno R4, ESP8266, ESP32 (cores 3.3.13 and 4.0.0), and Pico. See the [bildr.org Arduino library compatibility results](https://bildr.org/tools/arduino-library-compatibility/#TinyStepper).
+
 ## Usage ##
 
 The library provides a single class named TinyStepper with the following functions:
